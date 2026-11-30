@@ -55,9 +55,9 @@
     .purpose p{margin:0;font-size:clamp(1.3rem,2.6vw,1.75rem);line-height:1.55;font-weight:300;text-wrap:pretty}
     .join{text-align:center;padding:0 0 30px}
     .join-note{margin:10px 0 22px;font-size:.875rem;color:var(--muted)}
-    .first{max-width:450px;margin:0 auto 24px;color:var(--muted);font-size:.875rem;line-height:1.55;text-wrap:pretty}
+    .first{max-width:450px;margin:10px auto 28px;padding:18px 20px;border-radius:16px;background:#181611;color:var(--muted);font-size:.875rem;line-height:1.55;text-align:left;text-wrap:pretty}
     .first p{margin:0 0 7px}
-    .first strong{color:var(--ivory);font-weight:500}
+    .first strong{color:var(--ivory);font-weight:600}.first .promo-code{display:inline-block;padding:1px 7px;border-radius:5px;background:#2a251b;letter-spacing:.06em}.first p:last-child{margin-bottom:0}
     .first .restriction{font-size:.875rem;color:#b4ad9f}
     .footer-nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0 24px;color:var(--muted);font-size:.875rem}
     .footer-nav a{display:inline-flex;align-items:center;min-height:44px}
@@ -76,6 +76,7 @@
       .purpose{padding:17px 0 30px}.purpose h2{margin-bottom:15px}.purpose p{font-size:1.375rem;line-height:1.55}.join{padding-bottom:22px}.join-note{margin-bottom:23px}.first{max-width:365px}.footer-nav{gap:0 20px}
       .gleam:nth-child(3){left:90%;top:39%}.gleam:nth-child(4){right:2%;top:48%}.gleam:nth-child(5){left:1%;top:63%}.gleam:nth-child(7){left:3%;top:78%}
     }
+    .preparation{max-width:620px;margin:0 auto 32px;text-align:center}.preparation h2{margin:0 0 12px;font-size:1.125rem}.preparation p{margin:0;color:var(--muted);font-size:1rem;line-height:1.65;text-wrap:pretty}.preparation a{color:var(--ivory)}
   </style>
 </head>
 <body>
@@ -105,11 +106,15 @@
           <h2 id="purpose-title">Основная задача практики</h2>
           <p>Раскрыть активный функционал собственной световой природы в соответствии с потенциалом вашей системы, задачами Души и ёмкостью вашего поля.</p>
         </section>
+        <section class="preparation" aria-labelledby="preparation-title">
+          <h2 id="preparation-title">Подготовка к практике</h2>
+          <p>Перед практикой благоприятно пройти <a href="../chistka/">энергетическую чистку 8.12 · 19:00 МСК</a>.</p>
+        </section>
         <section class="join" aria-label="Участие в практике">
           <button class="button" type="button" disabled aria-describedby="join-note">Присоединиться</button>
           <p class="join-note" id="join-note">Ссылка на практику появится в том же окне после оплаты.</p>
           <aside class="first" aria-label="Первое участие">
-            <p>Если вы участвуете в практиках Академии впервые, для вас скидка <strong>50%</strong>. При оплате вводите промокод <strong>FIRST</strong>.</p>
+            <p>Если вы участвуете в практиках Академии впервые, для вас скидка <strong>50%</strong>. При оплате вводите промокод <strong class="promo-code">FIRST</strong>.</p>
             <p class="restriction">(Скидка действует только на разовые практики. На курсы и практикумы не распространяется.)</p>
           </aside>
           <nav class="footer-nav" aria-label="Связь и афиша"><a href="https://t.me/couturiermanager" target="_blank" rel="noopener noreferrer">Написать администратору</a><a href="../">Афиша Академии</a></nav>
