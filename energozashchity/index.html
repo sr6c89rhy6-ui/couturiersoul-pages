@@ -12,78 +12,102 @@
 <link rel="preload" href="../kody-kitov/assets/Forum-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <style>
 @font-face{font-family:Forum;src:url("../kody-kitov/assets/Forum-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
-:root{color-scheme:dark;--ivory:#eee5d4;--muted:#c5bcad;--gold:#d7bd85;--forum:Forum,Georgia,serif}
-*{box-sizing:border-box}html{background:#090909;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:#090909;color:var(--ivory);font:400 1rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+:root{color-scheme:dark;--black:#090909;--ivory:#eee5d4;--muted:#c5bcad;--gold:#cbbd98;--panel:#171713;--forum:Forum,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{background:var(--black);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;min-width:320px;background:var(--black);color:var(--ivory);font:400 1rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
 .page{width:min(1080px,calc(100% - 96px));margin:auto;padding:32px 0 18px}
-.masthead{text-align:center}.brand{margin:0;font:400 1.8rem/1.2 var(--forum);letter-spacing:.14em;text-transform:uppercase}.caption{margin:5px 0 0;color:var(--muted);font-size:.875rem;letter-spacing:.06em}
-.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:34px;align-items:center;padding:54px 0 36px}
-.kicker{margin:0 0 12px;color:var(--gold);font-size:.875rem;letter-spacing:.1em;text-transform:uppercase}
-h1{margin:0 0 18px;font:400 clamp(2.25rem,6vw,5rem)/1.05 var(--forum);letter-spacing:-.02em}
-.intro{margin:0 0 16px;max-width:560px;font-size:1.125rem;color:var(--muted)}
-.promise{margin:0;max-width:560px;font-size:1.125rem}
-.hero-art{margin:0;display:flex;justify-content:center}.hero-art img{display:block;width:100%;max-width:300px;height:auto}
-.content{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:12px 0 30px}
-h2{font:400 2rem/1.15 var(--forum);margin:0 0 15px}p{margin:0 0 15px}
-.audience{color:var(--muted)}.topics{margin:0;padding-left:1.15em;color:var(--muted)}.topics li{margin-bottom:8px;padding-left:3px}
-.practice{display:grid;grid-template-columns:140px minmax(0,1fr);gap:26px;align-items:center;max-width:780px;margin:0 auto;padding:12px 0 30px}
-.practice img{width:100%;height:auto;display:block}.practice p{color:var(--muted);margin:0}
-.bonus{max-width:780px;margin:0 auto 24px;padding:20px 24px;border-radius:16px;background:#171510}.bonus h2{font-size:1.75rem;margin-bottom:10px}.bonus p{margin:0;color:var(--muted)}
-.payment-options{max-width:470px;margin:20px auto 8px;padding:15px 18px;border-radius:14px;background:#171510;text-align:left;color:var(--muted);font-size:.875rem;line-height:1.55}.payment-options p{margin:0}.payment-options a{color:var(--ivory)}
-.join{max-width:670px;margin:0 auto;text-align:center;padding:14px 0 26px}
-.join .closing{font:400 clamp(1.6rem,3vw,2rem)/1.3 var(--forum);margin:0 0 24px}
-.start{margin:0 0 4px;color:var(--gold);font-size:1rem}.price{font:400 2.5rem/1.2 var(--forum);margin:0 0 18px}
-.button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 34px;border-radius:100px;background:var(--ivory);color:#171512;text-decoration:none;font-size:1rem;transition:background .2s}
-.button-small{margin-top:18px;min-height:44px;padding:8px 24px;font-size:.875rem}
-.button:hover{background:#dbc9a7}.join-note{font-size:.875rem;color:var(--muted);margin:10px 0 0}.back{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem;color:var(--muted)}
-.site-legal{width:100%;max-width:35rem;margin:10px auto 0;padding:6px 12px 16px;text-align:center;color:#b4ab9d;font:400 .75rem/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+p,h1,h2{margin-top:0}.masthead{text-align:center}.brand{margin:0;font:400 1.8rem/1.2 var(--forum);letter-spacing:.14em;text-transform:uppercase}.caption{margin:5px 0 0;color:var(--muted);font-size:.875rem;letter-spacing:.06em}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:34px;align-items:center;padding:54px 0 42px}
+.section-label{margin:0 0 13px;color:var(--gold);font-size:.875rem;letter-spacing:.09em;text-transform:uppercase}
+h1{margin:0 0 18px;font:400 clamp(2.1rem,6vw,5rem)/1.05 var(--forum);letter-spacing:-.02em}
+.intro{margin:0;max-width:530px;font-size:1.125rem;color:var(--muted);text-wrap:pretty}
+.hero-art{margin:0;display:flex;justify-content:center}.hero-art img{display:block;width:100%;max-width:290px;height:auto}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 32px;border-radius:100px;background:var(--ivory);color:#171512;text-decoration:none;font-size:1rem}
+.button-small{margin-top:24px;min-height:44px;padding:9px 25px;font-size:.9375rem}.button:hover{background:#dbcdb5}
+.audience{padding:0 0 36px}.audience h2{margin:0 0 17px;font:400 1.8rem/1.2 var(--forum)}
+.audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.audience-grid p{margin:0;padding:19px 23px;border-radius:18px;background:#151513;color:var(--muted);text-wrap:pretty}
+.program{padding:35px 36px 36px;margin-bottom:28px;background:#e6dfd0;color:#292b25;border-radius:28px 74px 28px 28px}
+.program .section-label{color:#706143;margin-bottom:7px}.program h2{font:400 2.5rem/1.1 var(--forum);margin:0 0 24px}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;padding:0;margin:0}
+.topics li{padding:15px 19px;background:#d9d2c3;border-radius:15px;font-size:1rem;line-height:1.5;text-wrap:pretty}
+.topics li:last-child{grid-column:1/-1}
+.experience{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0 0 36px}
+.experience-card{position:relative;overflow:hidden;padding:18px 30px 32px;border-radius:150px 150px 25px 25px;background:#151815;text-align:center;display:flex;flex-direction:column;align-items:center}
+.experience-card.bonus{background:#1b1812}
+.experience-art{margin:0 auto 10px;width:210px;height:215px;display:flex;align-items:center;justify-content:center}
+.experience-art img{display:block;width:100%;height:auto;max-height:215px;object-fit:contain;mask-image:radial-gradient(ellipse at center,#000 53%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,#000 53%,transparent 75%)}
+.experience-card .section-label{margin:0 0 9px}.experience-card h2{font:400 2.1rem/1.12 var(--forum);margin:0;max-width:340px;text-wrap:balance}
+.experience-card p:last-child:not(.section-label){margin:15px 0 0;color:var(--muted);font-size:1rem;line-height:1.6;max-width:350px;text-wrap:pretty}
+.registration{max-width:780px;margin:0 auto 24px;padding:27px 32px;border-radius:25px;background:#181815;display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px}
+.registration .section-label{margin-bottom:6px}.start{margin:0;font:400 2.25rem/1.15 var(--forum)}.price{margin:7px 0 0;font-size:1.25rem;color:var(--muted)}
+.payment-options{max-width:570px;margin:0 auto 15px;text-align:center;padding:6px 12px;color:var(--muted);font-size:.9375rem;line-height:1.6}
+.payment-options .payment-heading{margin:0 0 8px;color:var(--ivory);font-weight:500}.payment-options p{margin:0 0 5px}
+.payment-options a{display:inline-flex;align-items:center;min-height:44px;color:var(--ivory)}
+.back-wrap{text-align:center;margin:0}.back{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem;color:var(--muted)}
+.site-legal{width:100%;max-width:560px;margin:10px auto 0;padding:6px 12px 16px;text-align:center;color:#b4ab9d;font:400 .75rem/1.45 var(--sans)}
 .site-legal p{margin:0 0 4px;font:inherit}.site-legal-numbers{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 12px}.site-legal-numbers span{white-space:nowrap}
 .site-legal-links{display:flex;justify-content:center;flex-wrap:wrap;gap:0 16px}.site-legal-links a{display:inline-flex;align-items:center;min-height:32px;font:inherit}
-@media(max-width:700px){.page{width:calc(100% - 40px);padding-top:24px}.brand{font-size:1.55rem}.caption{font-size:.875rem;letter-spacing:.025em}.hero{grid-template-columns:1fr;gap:22px;padding:38px 0 24px}.hero-copy{text-align:center}h1{font-size:clamp(2.25rem,9vw,3.8rem)}.intro,.promise{font-size:1rem;margin-inline:auto}.hero-art img{max-width:170px}.content{grid-template-columns:1fr;gap:25px;padding-bottom:22px}h2{font-size:1.8rem;margin-bottom:11px}.practice{grid-template-columns:90px minmax(0,1fr);gap:16px;padding:8px 0 26px}.practice h2{font-size:1.65rem}.join{padding:12px 0 20px}.join .closing{font-size:1.65rem;margin-bottom:22px}.price{font-size:2.25rem}}
-@media(prefers-reduced-motion:reduce){.button{transition:none}}
-</style></head><body><div class="page">
+@media(max-width:850px){.page{width:calc(100% - 56px)}.hero{gap:15px}h1{font-size:clamp(2.1rem,6.6vw,4.2rem)}.experience{gap:17px}.experience-card{padding-inline:22px}.program{padding:28px}}
+@media(max-width:600px){.page{width:calc(100% - 40px);padding-top:24px}.brand{font-size:1.55rem}.caption{letter-spacing:.025em}
+.hero{grid-template-columns:1fr;gap:17px;padding:37px 0 25px}.hero-copy{text-align:center}h1{font-size:clamp(2rem,8.5vw,3.8rem)}.intro{font-size:1rem;max-width:350px;margin:auto}.hero-art img{max-width:160px}.button-small{margin-top:21px}
+.audience{padding-bottom:25px}.audience h2{font-size:1.7rem;margin-bottom:14px}.audience-grid{grid-template-columns:1fr;gap:10px}.audience-grid p{padding:17px 19px}
+.program{padding:26px 20px 24px;border-radius:24px 58px 24px 24px;margin-bottom:23px}.program h2{font-size:2rem;margin-bottom:19px}.topics{grid-template-columns:1fr;gap:9px}.topics li{padding:13px 15px;line-height:1.5}.topics li:last-child{grid-column:auto}
+.experience{grid-template-columns:1fr;gap:18px;margin-bottom:25px}.experience-card{padding:14px 24px 30px;border-radius:150px 150px 24px 24px}.experience-art{height:185px;width:185px;margin-bottom:4px}.experience-art img{max-height:185px}.experience-card h2{font-size:2rem}.experience-card p:last-child:not(.section-label){margin-top:13px}
+.registration{grid-template-columns:1fr;text-align:center;padding:25px 22px;gap:20px;margin-bottom:20px}.registration .button{justify-self:center}.start{font-size:2rem}.price{font-size:1.25rem;margin-top:8px}.payment-options{padding-inline:5px}.payment-options .payment-heading{max-width:300px;margin-inline:auto}
+}
+</style></head>
+<body><div class="page">
 <header class="masthead"><p class="brand">Кутюрье Души</p><p class="caption">Академия тонкого плана</p></header>
 <main>
 <section class="hero" aria-labelledby="course-title">
-<div class="hero-copy"><p class="kicker">Мини-курс · лекция + практика</p><h1 id="course-title">ЭНЕРГОЗАЩИТЫ</h1>
-<p class="intro">Энергогигиена и основы магической защиты себя, близких и пространства.</p>
-<p class="promise">Лекция и практика установки защиты на кокон. Бонус для участников - напитывание артефакта защитными качествами под конкретную задачу.</p><a class="button button-small" href="https://payform.ru/afd7YgN/" target="_blank" rel="noopener noreferrer">Присоединиться</a></div>
-<figure class="hero-art"><img src="assets/shield.webp" width="700" height="700" alt="Объёмный щит с анхом из состаренного золота" fetchpriority="high"></figure>
+  <div class="hero-copy"><p class="section-label">Мини-курс</p><h1 id="course-title">ЭНЕРГОЗАЩИТЫ</h1>
+    <p class="intro">Энергогигиена и основы магической защиты себя, близких и пространства.</p>
+    <a class="button button-small" href="https://payform.ru/afd7YgN/" target="_blank" rel="noopener noreferrer">Присоединиться</a>
+  </div>
+  <figure class="hero-art"><img src="assets/shield.webp" width="700" height="700" alt="Объёмный щит с анхом из состаренного золота" fetchpriority="high"></figure>
 </section>
-<div class="content">
-<section aria-labelledby="audience-title"><h2 id="audience-title">Для кого</h2>
-<p class="audience">Для начинающих магов и тех, кто хочет освоить энергогигиену в повседневной жизни.</p>
-<p class="audience">Для тех, кто хочет научиться ставить защиты на себя, детей, близких и дом.</p></section>
-<section aria-labelledby="topics-title"><h2 id="topics-title">Примерная программа лекции</h2>
-<ul class="topics">
-<li>Виды энергозащит и принципы их работы.</li>
-<li>Источники силы для создания защит.</li>
-<li>Техники установки энергозащит.</li>
-<li>Установка защиты на себя, близких и клиентов.</li>
-<li>Защита пространств и процессов.</li>
-<li>Создание защитных артефактов.</li>
-<li>Нюансы в работе с защитами.</li>
-</ul></section>
+<section class="audience" aria-labelledby="audience-title">
+  <h2 id="audience-title">Для кого</h2>
+  <div class="audience-grid">
+    <p>Для начинающих магов и тех, кто хочет освоить энергогигиену в повседневной жизни.</p>
+    <p>Для тех, кто хочет научиться ставить защиты на себя, детей, близких и дом.</p>
+  </div>
+</section>
+<section class="program" aria-labelledby="topics-title">
+  <p class="section-label">Лекция</p><h2 id="topics-title">Примерная программа</h2>
+  <ul class="topics">
+    <li>Виды энергозащит и принципы их работы.</li>
+    <li>Источники силы для создания защит.</li>
+    <li>Техники установки энергозащит.</li>
+    <li>Установка защиты на себя, близких и клиентов.</li>
+    <li>Защита пространств и процессов.</li>
+    <li>Создание защитных артефактов.</li>
+    <li>Нюансы в работе с защитами.</li>
+  </ul>
+</section>
+<div class="experience">
+  <section class="experience-card" aria-labelledby="practice-title">
+    <figure class="experience-art"><img src="assets/protection.webp" width="700" height="700" alt="Золотая фигура внутри защитного кокона" loading="lazy"></figure>
+    <p class="section-label">Практика</p><h2 id="practice-title">Установка защиты на кокон</h2>
+  </section>
+  <section class="experience-card bonus" aria-labelledby="bonus-title">
+    <figure class="experience-art"><img src="assets/artifact-pale-gold.webp" width="700" height="700" alt="Артефакт с анхом из бледного состаренного золота рядом с кварцем" loading="lazy"></figure>
+    <p class="section-label">Бонус для участников</p><h2 id="bonus-title">Артефакт под вашу задачу</h2>
+    <p>Напитывание собственного артефакта защитными качествами под конкретную задачу.</p>
+  </section>
 </div>
-<section class="practice" aria-labelledby="practice-title">
-<img src="assets/protection.webp" width="700" height="700" alt="Золотая фигура внутри защитной сферы" loading="lazy">
-<div><h2 id="practice-title">Практика установки защиты на кокон</h2><p>После лекции - практика установки защиты на собственный энергетический кокон.</p></div>
+<section class="registration" aria-label="Участие в мини-курсе">
+  <div><p class="section-label">Старт мини-курса</p><p class="start"><time datetime="2026-12-15">15 декабря</time></p><p class="price">4 000 ₽</p></div>
+  <a class="button" href="https://payform.ru/afd7YgN/" target="_blank" rel="noopener noreferrer">Присоединиться</a>
 </section>
-<section class="bonus" aria-labelledby="bonus-title">
-<h2 id="bonus-title">Бонус для участников</h2>
-<p>Напитывание собственного артефакта защитными качествами под конкретную задачу.</p>
-</section>
-<section class="join" aria-label="Участие в мини-курсе">
-<p class="closing">Для себя, детей, близких и дома - знания и техники, к которым вы сможете возвращаться, когда это необходимо.</p>
-<p class="start">Старт <time datetime="2026-12-15">15 декабря</time></p><p class="price">4 000 ₽</p>
-<a class="button" href="https://payform.ru/afd7YgN/" target="_blank" rel="noopener noreferrer">Присоединиться</a>
-<p class="join-note">Оплата участия в мини-курсе</p>
 <aside class="payment-options" aria-label="Условия оплаты для постоянных учеников и клиентов">
-<p>Для постоянных учеников Академии и клиентов можно разделить платежи или оплатить позднее. Для согласования условий <a href="https://t.me/couturiermanager" target="_blank" rel="noopener noreferrer">напишите администратору</a>.</p>
+  <p class="payment-heading">Для постоянных учеников Академии и клиентов</p>
+  <p>Можно разделить платежи или оплатить позднее.</p>
+  <a href="https://t.me/couturiermanager" target="_blank" rel="noopener noreferrer">Написать администратору</a>
 </aside>
-<a class="back" href="../">Афиша Академии</a>
-</section></main>
+<p class="back-wrap"><a class="back" href="../">Афиша Академии</a></p>
+</main>
 <footer class="site-legal" aria-label="Реквизиты и документы">
     <p>ИП Погудина Ксения Андреевна</p>
     <p class="site-legal-numbers"><span>ИНН 434567891814</span><span>ОГРНИП 324430000030176</span></p>
