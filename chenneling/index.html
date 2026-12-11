@@ -10,7 +10,7 @@
   <meta property="og:description" content="Работа и чтение тонкого плана. Развитие магических способностей. Последовательное освоение программы Академии.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://sr6c89rhy6-ui.github.io/couturiersoul-pages/chenneling/assets/temple-portal-v2.webp">
-  <link rel="preload" href="assets/history-pro-02.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../kody-kitov/assets/Forum-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="canonical" href="https://sr6c89rhy6-ui.github.io/couturiersoul-pages/chenneling/">
   <style>
     :root{color-scheme:dark;--night:#171a23;--ink:#272b30;--ivory:#eee8db;--muted:#c9c7cd;--gold:#c7ba98;--paper:#e9e3d7}
@@ -41,10 +41,10 @@
 .secondary-links a:first-child{display:none}
 @media(max-width:600px){.hero-copy{padding-bottom:360px}.below-note{margin-top:25px}.programme-intro h2{font-size:2.3rem}.block-topics{grid-template-columns:1fr}.block-topics-title{font-size:1.4rem;margin-top:32px}.participation{padding:24px;align-items:flex-start;flex-direction:column;gap:20px}.participation .button{width:100%}.enrolment-grid{display:block}.enrolment h2{font-size:2rem}.site-nav{padding-top:2px}.site-header{gap:14px}.site-nav a{white-space:nowrap}.brand-name{font-size:.875rem;letter-spacing:.1em}.brand-subtitle{font-size:.8125rem}}
 
-@font-face{font-family:"History Pro";src:url("assets/history-pro-02.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
-h1,h2,h3{font-family:"History Pro",Georgia,serif;font-weight:400}
+@font-face{font-family:Forum;src:url("../kody-kitov/assets/Forum-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+h1,h2,h3{font-family:Forum,Georgia,serif;font-weight:400}
 h1{font-size:clamp(3.5rem,7vw,6.6rem)}
-.hero-subtitle{font-family:"History Pro",Georgia,serif;font-size:clamp(1.7rem,2.8vw,2.4rem)}
+.hero-subtitle{font-family:Forum,Georgia,serif;font-size:clamp(1.7rem,2.8vw,2.4rem)}
 .below-note{width:fit-content;margin-top:30px}
 .programme{padding:70px 0;background:radial-gradient(ellipse at 92% 10%,#d1c5d344,transparent 58%),linear-gradient(140deg,#f1ebdf,#e3ded2 58%,#ddd8cf)}
 .programme-intro{margin-bottom:28px}
@@ -103,6 +103,30 @@ h1{font-size:3.5rem;line-height:1.05;letter-spacing:0}
 
 .module h3{font-size:1.15rem}
 @media(max-width:600px){h1{font-size:clamp(2.5rem,12.5vw,3.2rem)}.module h3{font-size:1.1rem}}
+
+.hero-art{filter:saturate(.6)}
+.programme{background:radial-gradient(ellipse at 90% 15%,#d6d1da33,transparent 58%),linear-gradient(140deg,#f3f0e9,#eae7df 65%,#e1ddd6)}
+.programme-intro{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;max-width:none;align-items:center;margin-bottom:32px}
+.programme-intro h2{max-width:660px}
+.programme-intro p{max-width:640px}
+.editorial-collage{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:center;max-width:390px;justify-self:end;width:100%;margin:0}
+.editorial-collage img{display:block;width:100%;object-fit:cover;border:5px solid #fbf9f3;filter:grayscale(1) contrast(.9)}
+.editorial-sea{height:250px;object-position:center}
+.editorial-stone{height:166px;margin-top:55px;object-position:100% center}
+.module h3{font-family:Arial,Helvetica,sans-serif;font-size:1rem;line-height:1.4}
+.module{background:linear-gradient(120deg,#fffaf177,#e5e0dc66)}
+.module:first-child{background:linear-gradient(120deg,#dfd4bfaa,#e4dadc88)}
+.sequence{background:linear-gradient(115deg,#dbd3c3,#e7dfd1 52%,#d9d2d7)}
+@media(max-width:900px){.programme-intro{gap:30px;grid-template-columns:1.1fr .9fr}.editorial-collage{gap:12px}.editorial-sea{height:220px}.editorial-stone{height:145px}}
+@media(max-width:600px){
+h1{font-size:3.5rem}
+.hero-subtitle{font-family:Forum,Georgia,serif}
+.programme-intro{display:block}
+.editorial-collage{max-width:310px;margin:26px auto 28px;gap:16px;justify-self:auto}
+.editorial-sea{height:180px}
+.editorial-stone{height:125px;margin-top:40px}
+.module h3{font-family:Arial,Helvetica,sans-serif;font-size:1rem;line-height:1.4}
+}
 </style>
 </head>
 <body>
@@ -120,9 +144,9 @@ h1{font-size:3.5rem;line-height:1.05;letter-spacing:0}
   <section class="programme" id="programme" aria-labelledby="programme-title">
     <div class="wrap">
       <div class="programme-intro">
-        <div><h2 id="programme-title">Концепция исследования</h2><p>Перечисленные темы - основа программы. Каждый блок раскрывается глубже, включая дополнительные аспекты и практическую работу.</p></div>
-        
-      </div>
+<div><h2 id="programme-title">Концепция исследования</h2><p>Перечисленные темы - основа программы. Каждый блок раскрывается глубже, включая дополнительные аспекты и практическую работу.</p></div>
+<div class="editorial-collage" aria-hidden="true"><img class="editorial-sea" src="assets/sea-temple-editorial.webp" width="1024" height="1280" alt="" loading="lazy"><img class="editorial-stone" src="assets/temple-portal-v2.webp" width="1536" height="1024" alt="" loading="lazy"></div>
+</div>
       <aside class="sequence" aria-labelledby="sequence-title"><h3 id="sequence-title">Только последовательное освоение</h3><p>Каждый блок опирается на навыки предыдущих. <strong>Допуск к следующему блоку возможен только после освоения всех предыдущих.</strong> Пропустить этапы и начать с середины программы нельзя.</p></aside>
       <h3 class="topics-heading">Темы</h3><ol class="module-list" aria-label="Блоки программы в порядке освоения">
 <li class="module"><span class="module-number" aria-hidden="true">01</span><h3>Активация многомерного восприятия</h3><p class="intake-label">Идёт набор</p><a class="module-more" href="#enrolment">Подробнее</a></li>
