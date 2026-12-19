@@ -34,20 +34,23 @@
     .tagline{max-width:19ch;margin:0;color:var(--ink);font:400 clamp(1.75rem,3vw,2.4rem)/1.13 var(--forum);text-wrap:balance}
     .art{margin:0;min-width:0;pointer-events:none}
     .art img{display:block;width:100%;height:auto;max-height:590px;object-fit:cover;object-position:center 16%;mix-blend-mode:screen;mask-image:linear-gradient(180deg,transparent,#000 6%,#000 81%,transparent),linear-gradient(90deg,transparent,#000 11%,#000 89%,transparent);mask-composite:intersect}
-    .content{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(36px,7vw,100px)}
+    .content{max-width:830px;margin-inline:auto}
+    .content > section{padding-block:30px;border-top:1px solid #d8c29b59}
     h2{margin:0 0 16px;font-size:clamp(2rem,4vw,2.75rem);line-height:1.08;letter-spacing:-.016em}
     .copy{margin:0 0 12px;color:var(--muted);text-wrap:pretty}
     .copy:last-child{margin-bottom:0}
     .program-summary{margin:0 0 14px;color:var(--gold)}
-    .program-summary span{display:inline-block}
     .levels{margin:0;padding:0 0 0 29px}
     .levels li{padding-left:8px;margin-bottom:9px}
     .levels li::marker{font-family:var(--forum);color:var(--gold)}
-    .bonus{margin:18px 0 0;color:var(--muted)}
-    .bonus strong,.future strong{color:var(--ink);font-weight:500}
-    .participation{max-width:42rem;margin:58px auto 0;padding:24px 12px 12px;text-align:center;background:radial-gradient(ellipse at 50% 33%,#c5a37612,transparent 67%)}
+    .mentor-work{padding-inline:clamp(12px,4vw,36px);text-align:center;background:radial-gradient(ellipse at center,#a5824e1f,transparent 76%)}
+    .mentor-label{margin:0 0 8px;color:var(--gold);font-size:.84rem;letter-spacing:.085em;text-transform:uppercase}
+    .mentor-work h2{margin-bottom:9px;color:#eddbb6;text-wrap:balance}
+    .mentor-copy{max-width:31rem;margin:0 auto;color:var(--ink);text-wrap:pretty}
+    .future strong{color:var(--ink);font-weight:500}
+    .participation{padding-inline:12px;text-align:center;background:radial-gradient(ellipse at 50% 33%,#c5a37612,transparent 67%)}
     .participation h2{margin-bottom:13px}
-    .early{margin:0;color:var(--gold);font-size:.95rem}
+    .phase{margin:0;color:var(--gold);font-size:.95rem}
     .price{margin:3px 0 10px;color:var(--ink);font:400 clamp(3rem,7vw,4.2rem)/1.05 var(--forum);font-variant-numeric:tabular-nums;white-space:nowrap}
     .future{margin:0 auto 20px;max-width:31rem;color:var(--muted);text-wrap:pretty}
     .join{min-height:48px;min-width:180px;padding:10px 24px;border:0;border-radius:100px;background:#d8c29b;color:#171218;font:inherit;font-weight:500;line-height:1.3}
@@ -69,9 +72,9 @@
       .tagline{max-width:21ch;margin-inline:auto;font-size:clamp(1.5rem,5.3vw,2rem)}
       .art{width:min(100%,360px);margin:3px auto 0}
       .art img{max-height:352px;object-position:center 7%}
-      .content{grid-template-columns:minmax(0,1fr);gap:30px}
+      .content > section{padding-block:23px}
       h2{margin-bottom:12px}
-      .participation{margin-top:30px;padding:18px 0 6px}
+      .participation{padding-inline:0}
       .back{margin-top:12px}
     }
     @media(max-width:350px){.page{width:calc(100% - 32px)}.brand-caption{letter-spacing:.04em}.art img{max-height:292px}}
@@ -103,23 +106,29 @@
         </section>
         <section aria-labelledby="program-title">
           <h2 id="program-title">Программа</h2>
-          <p class="program-summary"><span>1 теоретическая лекция</span> · <span>3 магические работы</span></p>
+          <p class="program-summary">1 лекция + 3 магических работы</p>
           <ol class="levels" type="I">
             <li>Сборка себя в текущем воплощении.</li>
             <li>Сборка фрагментов Души из многомерности.</li>
             <li>Реинкарнационная сборка.</li>
           </ol>
-          <p class="bonus"><strong>Бонусная практика</strong> - возвращение энергии из минувших систем.</p>
+        </section>
+        <section class="mentor-work" aria-labelledby="mentor-title">
+          <p class="mentor-label">Для каждого участника</p>
+          <h2 id="mentor-title">Работа с вашим фантомом</h2>
+          <p class="mentor-copy">Я проведу её, чтобы усилить вашу связь с высшими наставниками.</p>
+        </section>
+        <section class="participation" aria-labelledby="price-title" data-registration-opens="" data-early-url="" data-standard-url="">
+          <h2 id="price-title">Стоимость участия</h2>
+          <div aria-live="polite">
+            <p class="phase">Ранняя регистрация</p>
+            <p class="price">7 777 ₽</p>
+          </div>
+          <p class="future">Цена ранней регистрации действует первые 5 дней. Затем здесь автоматически установится стандартная цена - <strong>9 900 ₽</strong>.</p>
+          <button class="join" type="button" aria-describedby="join-note" disabled>Присоединиться</button>
+          <p class="join-note" id="join-note">Ссылка на регистрацию появится здесь.</p>
         </section>
       </div>
-      <section class="participation" aria-labelledby="price-title">
-        <h2 id="price-title">Стоимость участия</h2>
-        <p class="early">Ранняя регистрация</p>
-        <p class="price">7 777 ₽</p>
-        <p class="future">Через 5 дней после открытия регистрации стоимость составит <strong>9 900 ₽</strong>.</p>
-        <button class="join" type="button" aria-describedby="join-note" disabled>Присоединиться</button>
-        <p class="join-note" id="join-note">Ссылка на регистрацию появится здесь.</p>
-      </section>
       <p class="back"><a href="../">Афиша Академии</a></p>
     </main>
     <footer class="site-legal" aria-label="Реквизиты и документы">
@@ -131,5 +140,47 @@
     </nav>
   </footer>
   </div>
+  <script>
+    (() => {
+      const section = document.querySelector('.participation');
+      const opensAt = Date.parse(section.dataset.registrationOpens);
+      if (!Number.isFinite(opensAt)) return;
+
+      const standardAt = opensAt + 5 * 24 * 60 * 60 * 1000;
+      const phase = section.querySelector('.phase');
+      const price = section.querySelector('.price');
+      const terms = section.querySelector('.future');
+      const join = section.querySelector('.join');
+      const note = section.querySelector('.join-note');
+      let timer;
+
+      const update = () => {
+        clearTimeout(timer);
+        const now = Date.now();
+        const standard = now >= standardAt;
+        const url = standard ? section.dataset.standardUrl : section.dataset.earlyUrl;
+        const available = now >= opensAt && /^https:\/\//.test(url || '');
+        phase.textContent = standard ? 'Стандартная цена' : 'Ранняя регистрация';
+        price.textContent = standard ? '9 900 ₽' : '7 777 ₽';
+        terms.hidden = standard;
+        join.disabled = !available;
+        note.hidden = available;
+        if (available) join.removeAttribute('aria-describedby');
+        else join.setAttribute('aria-describedby', 'join-note');
+        const nextChange = now < opensAt ? opensAt : standardAt;
+        if (now < nextChange) timer = setTimeout(update, Math.min(nextChange - now, 2147483647));
+        return available ? url : null;
+      };
+
+      join.addEventListener('click', () => {
+        const url = update();
+        if (url) window.location.assign(url);
+      });
+      window.addEventListener('pageshow', update);
+      window.addEventListener('focus', update);
+      document.addEventListener('visibilitychange', update);
+      update();
+    })();
+  </script>
 </body>
 </html>
