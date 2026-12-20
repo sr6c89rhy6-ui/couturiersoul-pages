@@ -1,0 +1,61 @@
+@font-face{font-family:Forum;src:url("../kody-kitov/assets/Forum-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+:root{color-scheme:dark;--forum:Forum,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#0d0b10}
+body{min-height:100vh;margin:0;color:var(--ink);background:radial-gradient(ellipse at 86% 16%,var(--glow),transparent 58%),var(--night);font:400 1rem/1.65 var(--sans)}
+body.higher{--night:#0c0d19;--glow:#242041;--ink:#f2ecf6;--muted:#d0ccdb;--accent:#deccaa;--rule:#bab2d34d}
+body.isis{--night:#100c0b;--glow:#2c1e16;--ink:#f4eadc;--muted:#d6c9bb;--accent:#e0c49d;--rule:#d8b4844d}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+.page{width:min(1120px,calc(100% - 88px));margin-inline:auto;padding:28px 0 16px}
+.masthead{text-align:center;margin-bottom:34px}
+.brand{margin:0;font:400 clamp(1.45rem,3vw,1.9rem)/1.16 var(--forum);letter-spacing:.13em;text-transform:uppercase}
+.brand-caption{margin:5px 0 0;color:var(--muted);font-size:.875rem;letter-spacing:.07em}
+.hero{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);align-items:center;gap:clamp(22px,4vw,48px)}
+.format{margin:0 0 14px;color:var(--accent);font-size:.875rem;letter-spacing:.08em}
+h1,h2{font-family:var(--forum);font-weight:400}
+h1{margin:0 0 14px;font-size:clamp(3.2rem,6.15vw,5.5rem);line-height:.98;letter-spacing:-.03em;text-wrap:balance}
+h1 span{display:block}
+h1 .subtitle{margin-top:7px;max-width:19ch;font-size:.57em;line-height:1.04;letter-spacing:-.018em}
+.date{margin:0;color:var(--accent);font-size:1.02rem;line-height:1.48}
+.date time{font-variant-numeric:tabular-nums}
+.hero-art,.gallery img{display:block;width:100%;height:auto;object-fit:cover;border-radius:5px}
+.hero-art{aspect-ratio:3/2;box-shadow:0 14px 42px #0004}
+.isis .hero-art{object-position:center 34%}
+.content{max-width:830px;margin:32px auto 0}
+.intro,.detail{padding-block:22px;border-top:1px solid var(--rule)}
+.copy{margin:0 0 .75em;color:var(--muted);text-wrap:pretty}
+.copy:last-child{margin-bottom:0}
+.intro .copy{color:var(--ink);font-size:1.065rem}
+h2{margin:0 0 10px;font-size:clamp(1.9rem,3.8vw,2.7rem);line-height:1.08;letter-spacing:-.015em}
+.gallery{display:grid;gap:10px;margin:0 auto}
+.gallery.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:646px}
+.gallery.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gallery img{aspect-ratio:4/3}
+.enrol{text-align:center;padding:21px 0 6px}
+.join{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:176px;padding:10px 24px;border:0;border-radius:100px;background:var(--accent);color:#17131a;font:inherit;font-weight:500;line-height:1.3}
+.join:disabled{opacity:.68}
+.back{text-align:center;margin:5px 0 0;color:var(--muted);font-size:.925rem}
+.back a,.site-legal-links a{display:inline-flex;align-items:center;min-height:40px}
+.site-legal{max-width:560px;margin:12px auto 0;padding:0 6px 12px;text-align:center;color:#bdb5b0;font-size:12px;line-height:1.45}
+.site-legal p{margin:0 0 4px}
+.site-legal-numbers,.site-legal-links{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 12px}
+.site-legal-numbers span{white-space:nowrap}
+.site-legal-links a{min-height:36px}
+@media(max-width:740px){
+ .page{width:calc(100% - 40px);padding-top:23px}
+ .masthead{margin-bottom:25px}
+ .hero{grid-template-columns:minmax(0,1fr);gap:17px}
+ .hero-copy{text-align:center}
+ .format{margin-bottom:9px;font-size:.8rem;letter-spacing:.045em}
+ h1{margin-bottom:9px;font-size:clamp(2.55rem,9.3vw,4.5rem);line-height:.98}
+ h1 .subtitle{margin:5px auto 0;font-size:.66em}
+ .date{font-size:.94rem}
+ .hero-art{max-width:560px;margin-inline:auto}
+ .content{margin-top:20px}
+ .intro,.detail{padding-block:16px}
+ .gallery{gap:7px}
+ .gallery.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .enrol{padding-top:19px}
+}
+@media(max-width:350px){.page{width:calc(100% - 32px)}.brand-caption{letter-spacing:.04em}}
