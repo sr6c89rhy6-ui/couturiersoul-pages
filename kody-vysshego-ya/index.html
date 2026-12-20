@@ -15,6 +15,15 @@
   <link rel="canonical" href="https://sr6c89rhy6-ui.github.io/couturiersoul-pages/kody-vysshego-ya/">
   <link rel="preload" href="../kody-kitov/assets/Forum-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="../assets/january-practices.css">
+  <style>
+    .donation{margin-top:24px;padding-top:22px;border-top:1px solid var(--rule)}
+    .donation-minimum{margin:0 0 7px;color:var(--accent)}
+    .donation-note{margin:0 auto 15px;max-width:35ch;color:var(--muted);font-size:.9375rem}
+    .donation .join{text-decoration:none;margin-bottom:12px}
+    .donation .join:hover{background:#eadcc0}
+    .donation .join:focus-visible{outline-color:var(--accent)}
+    .donation .join + .donation-note{margin-bottom:0}
+  </style>
 </head>
 <body class="higher">
   <div class="page">
@@ -47,9 +56,13 @@
           <img src="assets/flow.webp" width="640" height="480" alt="Серебристые световые коды движутся в Потоке" loading="lazy" decoding="async">
           <img src="assets/structure.webp" width="640" height="480" alt="Полупрозрачные слои многомерной структуры человека соединены нитями света" loading="lazy" decoding="async">
         </div>
-        <div class="enrol">
-          <button class="join" type="button" disabled>Присоединиться</button>
-        </div>
+        <section class="enrol donation" aria-labelledby="participation-title">
+          <h2 id="participation-title">Участие за донат</h2>
+          <p class="donation-minimum">Минимальный донат - <strong>1&nbsp;000&nbsp;₽</strong></p>
+          <p class="donation-note">В форме оплаты введите сумму самостоятельно.</p>
+          <a class="join" href="https://couturiersoul.payform.ru">Присоединиться</a>
+          <p class="donation-note">После оплаты пришлите чек <a href="https://t.me/couturiermanager">администратору</a>.</p>
+        </section>
       </div>
       <p class="back"><a href="../">Афиша Академии</a></p>
     </main>
