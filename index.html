@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#eeece5">
-  <meta name="description" content="Афиша Академии «Кутюрье Души». 21 декабря в 20:20 МСК - «Зимнее солнцестояние». Мини-курс «Энергозащиты» и прошедшие практики доступны в записи.">
-  <meta property="og:title" content="Ближайшие события | Кутюрье Души">
+  <meta name="description" content="Афиша Академии «Кутюрье Души». 17 января 2027 · Коды Высшего Я. 22 января · Изида. Активация магической памяти. Практики и мини-курс в записи.">
+  <meta property="og:title" content="Афиша Академии | Кутюрье Души">
   <meta property="og:description" content="Практики, ченнелинг и курсы Академии тонкого плана.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sr6c89rhy6-ui.github.io/couturiersoul-pages/">
-  <title>Ближайшие события | Кутюрье Души</title>
+  <title>Афиша Академии | Кутюрье Души</title>
   <link rel="preload" href="kody-kitov/assets/Forum-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <style>
     @font-face{font-family:Forum;src:url("kody-kitov/assets/Forum-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
     :root{color-scheme:light;--paper:#eeece5;--ink:#252623;--body:#41413b;--gold:#77632e;--button:#30312b;--forum:Forum,Georgia,serif}
     *{box-sizing:border-box}
     html{background:var(--paper);text-size-adjust:100%;-webkit-text-size-adjust:100%}
-    body{margin:0;min-width:320px;background:var(--paper);color:var(--ink);font:400 1rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;isolation:isolate}
+    body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;isolation:isolate}
     body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.29;background-image:url("assets/paper-grain.svg");background-repeat:repeat;background-size:440px 440px}
     a{-webkit-tap-highlight-color:transparent;color:inherit;text-underline-offset:.24em}
     a:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
@@ -93,6 +93,25 @@
     .site-legal-links a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
     .site-legal.is-dark{color:#bccbd0}
     @media(max-width:560px){.site-legal{margin-top:12px;padding-inline:8px}.site-legal-links{column-gap:14px}}
+    .shortcuts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+    .shortcuts a{display:flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid #77632e75;min-height:44px;padding:8px 18px;border-radius:30px}
+    .shortcuts a:hover,.shortcuts a:focus-visible{background:var(--button);color:var(--paper)}
+    .event-group{scroll-margin-top:12px}
+    #events{border:0;margin-top:8px}
+    .group-title{color:var(--gold)}
+    .higher,.isis{background-image:url("assets/january-emblems.webp");background-size:200% 100%}
+    .higher{background-position:left center}.isis{background-position:right center}
+    @media(max-width:560px){
+      .shortcuts{display:grid;grid-template-columns:1.55fr 1fr;gap:6px}
+      .shortcuts a{font-size:.875rem;padding:6px 3px;text-align:center}
+      .shortcuts a:last-child{grid-column:1/-1}
+      .event h2{font-size:clamp(1.63rem,8vw,2.4rem)}
+      .event .date{font-size:clamp(.97rem,4.35vw,1.15rem);letter-spacing:.01em}
+      .event .event-type{font-size:.94rem}
+      .group-title{font-size:1.8rem}
+      h1{margin-bottom:20px}
+      .masthead{margin-bottom:22px}
+    }
   </style>
 </head>
 <body>
@@ -102,11 +121,59 @@
       <p class="brand">Кутюрье Души</p>
       <p class="brand-caption">Академия тонкого плана</p>
     </header>
-    <h1>Ближайшие события</h1>
-    <div class="events" id="events" aria-label="Афиша Академии">
+    <h1>Афиша</h1>
+    <nav class="shortcuts" aria-label="Разделы афиши">
+      <a href="#events">Предстоящие события</a>
+      <a href="#recordings">В записи</a>
+      <a href="https://couturiersoul.ru/session">Индивидуальные услуги</a>
+    </nav>
+    <section class="event-group" id="events" aria-labelledby="events-title">
+      <h2 class="group-title" id="events-title">Январь 2027</h2>
+      <div class="events">
+      <article class="event" aria-labelledby="higher-title">
+        <div class="event-copy">
+          <p class="date"><time datetime="2027-01-17T10:00:00+03:00">17 января · 10:00 МСК</time></p>
+          <h2 id="higher-title">Коды Высшего Я</h2>
+          <p class="event-type">Ченнелинг-передача</p>
+          <p class="description">В общем Потоке каждый принимает свои коды от Высшего Я и кураторов в соответствии с текущими задачами Души. Сумму энергообмена вы выбираете сами.</p>
+          <a class="details" href="kody-vysshego-ya/" aria-label="Подробнее о практике «Коды Высшего Я»">Подробнее</a>
+        </div>
+        <div class="event-art higher" aria-hidden="true"></div>
+      </article>
+      <article class="event" aria-labelledby="isis-title">
+        <div class="event-copy">
+          <p class="date"><time datetime="2027-01-22T20:00:00+03:00">22 января · 20:00 МСК</time></p>
+          <h2 id="isis-title">Изида. Активация магической памяти</h2>
+          <p class="event-type">Ченнелинг-передача + энергопрактика</p>
+          <p class="description">После передачи от Изиды мы обратимся к опыту тех воплощений, в которых Душа уже осваивала магические навыки.</p>
+          <a class="details" href="izida-magicheskaya-pamyat/" aria-label="Подробнее о практике «Изида. Активация магической памяти»">Подробнее</a>
+        </div>
+        <div class="event-art isis" aria-hidden="true"></div>
+      </article>
+      </div>
+    </section>
+    <section class="event-group" id="ongoing" aria-labelledby="ongoing-title">
+      <h2 class="group-title" id="ongoing-title">Текущий курс</h2>
+      <div class="events">
+      <article class="event" aria-labelledby="woman-title">
+        <div class="event-copy">
+          <p class="date">НОЯБРЬ - ЯНВАРЬ</p>
+          <h2 id="woman-title">Сила женщины</h2>
+          <p class="event-type">Теоретический курс в формате закрытого клуба</p>
+          <p class="course-status">Рабочее пространство уже сформировано. Сейчас идёт включение в энергетические и информационные процессы. Лекционные встречи начнутся, когда группа закрепится в рабочем пространстве.</p>
+          <p class="note course-open">Ещё можно присоединиться.</p>
+          <a class="details" href="sila-zhenshchiny/" aria-label="Подробнее о курсе Сила женщины">Подробнее</a>
+        </div>
+        <div class="event-art woman" aria-hidden="true"></div>
+      </article>
+      </div>
+    </section>
+    <section class="event-group" id="recordings" aria-labelledby="recordings-title">
+      <h2 class="group-title" id="recordings-title">Сейчас доступны в записи</h2>
+      <div class="events">
       <article class="event" aria-labelledby="solstice-title">
         <div class="event-copy">
-          <p class="date"><time datetime="2026-12-21T20:20:00+03:00">21 декабря · 20:20 МСК</time></p>
+          <p class="date"><span class="soon">В записи</span></p>
           <h2 id="solstice-title">Зимнее солнцестояние</h2>
           <p class="event-type">Практика</p>
           <p class="description">Включаемся в новый солнечный цикл и направляем магию Солнца на предстоящий год.</p>
@@ -124,33 +191,6 @@
           <a class="details" href="energozashchity/" aria-label="Подробнее о мини-курсе Энергозащиты">Подробнее</a>
         </div>
         <div class="event-art energy-protection" aria-hidden="true"></div>
-      </article>
-    </div>
-    <section class="event-group" aria-labelledby="recordings-title">
-      <h2 class="group-title" id="recordings-title">Практики в записи</h2>
-      <div class="events">
-      <article class="event" aria-labelledby="pleyady-title">
-        <div class="event-copy">
-          <p class="date"><span class="soon">В записи</span></p>
-          <h2 id="pleyady-title">ПЛЕЯДЫ</h2>
-          <p class="event-type">Ченнелинг-передача · энергокоррекция</p>
-          <p class="description">Передача необходимых кодов и ресурса для энергетической коррекции системы под запрос Души. Индивидуальная работа через проводника в пространстве Академии.</p>
-          <p class="note">Навыки для участия не требуются.</p>
-          <p class="note">Онлайн или в записи - разницы по эффективности нет. Доступ до <time datetime="2026-12-25">25.12</time>.</p>
-          <a class="details" href="pleyady/" aria-label="Подробнее о практике ПЛЕЯДЫ">Подробнее</a>
-        </div>
-        <div class="event-art pleyady" aria-hidden="true"></div>
-      </article>
-      <article class="event" aria-labelledby="dragon-title">
-        <div class="event-copy">
-          <p class="date"><span class="soon">В записи</span></p>
-          <h2 id="dragon-title">Звёздный дракон</h2>
-          <p class="event-type">Активация эфирного огня</p>
-          <p class="description">Энергопрактика + ченнелинг-передача. Погружение в эфирную систему и индивидуальная передача кодов пробуждения эфирного огня.</p>
-          <p class="note">Аудиопрактика с частотами. Онлайн или в записи - разницы по эффективности нет. Доступ до <time datetime="2026-12-28">28.12</time>.</p>
-          <a class="details" href="zvezdny-drakon/" aria-label="Подробнее о практике Звёздный дракон">Подробнее</a>
-        </div>
-        <div class="event-art dragon" aria-hidden="true"></div>
       </article>
       <article class="event" aria-labelledby="light-force-title">
         <div class="event-copy">
@@ -172,6 +212,28 @@
         </div>
         <div class="event-art cleansing" aria-hidden="true"></div>
       </article>
+      <article class="event" aria-labelledby="dragon-title">
+        <div class="event-copy">
+          <p class="date"><span class="soon">В записи</span></p>
+          <h2 id="dragon-title">Звёздный дракон</h2>
+          <p class="event-type">Активация эфирного огня</p>
+          <p class="description">Энергопрактика + ченнелинг-передача. Погружение в эфирную систему и индивидуальная передача кодов пробуждения эфирного огня.</p>
+          <p class="note" id="dragon-limit">Доступ до 28 декабря включительно.</p>
+          <a class="details" id="dragon-link" href="zvezdny-drakon/" aria-label="Подробнее о практике Звёздный дракон">Подробнее</a>
+        </div>
+        <div class="event-art dragon" aria-hidden="true"></div>
+      </article>
+      <article class="event" aria-labelledby="pleyady-title">
+        <div class="event-copy">
+          <p class="date"><span class="soon">В записи</span></p>
+          <h2 id="pleyady-title">ПЛЕЯДЫ</h2>
+          <p class="event-type">Ченнелинг-передача · энергокоррекция</p>
+          <p class="description">Передача необходимых кодов и ресурса для энергетической коррекции системы под запрос Души. Индивидуальная работа через проводника в пространстве Академии.</p>
+          <p class="note">Навыки для участия не требуются.</p>
+          <a class="details" href="https://t.me/couturiermanager" aria-label="Уточнить доступ к записи «Плеяды»">Уточнить доступ</a>
+        </div>
+        <div class="event-art pleyady" aria-hidden="true"></div>
+      </article>
       <article class="event" aria-labelledby="whales-title">
         <div class="event-copy">
           <p class="date"><span class="soon">В записи</span></p>
@@ -184,26 +246,10 @@
       </article>
       </div>
     </section>
-    <section class="event-group" aria-labelledby="ongoing-title">
-      <h2 class="group-title" id="ongoing-title">Текущий курс</h2>
-      <div class="events">
-      <article class="event" aria-labelledby="woman-title">
-        <div class="event-copy">
-          <p class="date">НОЯБРЬ - ЯНВАРЬ</p>
-          <h2 id="woman-title">Сила женщины</h2>
-          <p class="event-type">Теоретический курс в формате закрытого клуба</p>
-          <p class="course-status">Рабочее пространство уже сформировано. Сейчас идёт включение в энергетические и информационные процессы. Лекционные встречи начнутся, когда группа закрепится в рабочем пространстве.</p>
-          <p class="note course-open">Ещё можно присоединиться.</p>
-          <a class="details" href="sila-zhenshchiny/" aria-label="Подробнее о курсе Сила женщины">Подробнее</a>
-        </div>
-        <div class="event-art woman" aria-hidden="true"></div>
-      </article>
-      </div>
-    </section>
     <footer class="payment">
       <p class="offer">Первое участие в разовой практике со скидкой 50%</p>
       <p class="promocode">Промокод <strong>FIRST</strong></p>
-      <p class="installments">(Скидка действует только на разовые практики. На курсы и практикумы не распространяется.)</p>
+      <p class="installments">(Скидка действует только для новых участников на разовые практики. На курсы и практикумы не распространяется.)</p>
       <p class="installments">Для постоянных учеников и клиентов доступно разделение платежей.</p>
       <a class="admin" href="https://t.me/couturiermanager" target="_blank" rel="noopener noreferrer">Написать администратору</a>
     </footer>
@@ -216,5 +262,14 @@
     </nav>
   </footer>
   </main>
+  <script>
+    if (Date.now() >= Date.parse('2026-12-29T00:00:00+03:00')) {
+      document.getElementById('dragon-limit').hidden = true;
+      const link = document.getElementById('dragon-link');
+      link.href = 'https://t.me/couturiermanager';
+      link.textContent = 'Уточнить доступ';
+      link.setAttribute('aria-label','Уточнить доступ к записи «Звёздный дракон»');
+    }
+  </script>
 </body>
 </html>
